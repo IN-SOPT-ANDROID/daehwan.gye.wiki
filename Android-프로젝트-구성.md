@@ -60,5 +60,6 @@ View 의 container 역할을 수행한다.
 View 의 배치 depth 를 깊게 두지 않고 동일 depth 내에서도 복잡하지 않게 view 들을 펼쳐 구성하기 위해 사용한다.
 ##### 제약 조건
 > 제약 조건이란 다른 view component, 부모 layout 혹은 보이지 않은 guide line 에 대한 정렬 또는 연결을 나타낸다.
+
 `ConstraintLayout` 은 위치를 정의하기 위해 `horizontal` 및 `vertical` 의 제약 조건을 각각 최소 하나 이상 추가해야한다.  
 ![스크린샷 2022-10-02 오후 3 55 23](https://user-images.githubusercontent.com/26921986/193441996-b2e12a11-bb72-4ac5-8e26-c7a5f1229e27.png)
