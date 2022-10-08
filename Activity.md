@@ -1,14 +1,29 @@
-https://developer.android.com/guide/topics/manifest/activity-element?hl=ko
+> ref  
+> https://developer.android.com/guide/components/activities/intro-activities?hl=en
 
-application의 view 의 행위를 담당한다. (event 처리)  
+crutial component of an Android app, provides the window in which the app draws its UI.
+- View 처리
+- Event 처리
 
-## `serContentView(resId:Int)`
+# Manifest
+Activity 를 활용하기 위해, manifest 에 Activity  를 선언하고, 설정값들을 추가해주어야한다.
+
+## Declare Activity
+Activity 를 선언하기위해 필요한 최소한의 속성은 `android:name` 이다.
+
+### >기타 속성 값들
+- https://developer.android.com/guide/topics/manifest/activity-element
+
+> `WIP`, 적용해 나가면서 채워갈 예정.
+
+#### `serContentView(resId:Int)`
 layout 파일을 객체화시키는 method
 
-## `inflate`
+#### `inflate`
 XML 의 Layout 컴포넌트들을 객체로 변환해주는 과정이다.
 
-
+## Declare IntentFilter
+- https://developer.android.com/guide/components/intents-filters?hl=en
 
 ## 속성값
 ### `exported`
