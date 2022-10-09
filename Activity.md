@@ -5,15 +5,19 @@ crutial component of an Android app, provides the window in which the app draws 
 - View 처리
 - Event 처리
 
-# [1] Manifest
+---
+
+# Manifest
 Activity 를 활용하기 위해, manifest 에 Activity  를 선언하고, 설정값들을 추가해주어야한다.
 
-## Declare Activity
+## 1. Declare Activity
 Activity 를 선언하기위해 필요한 최소한의 속성은 `android:name` 이다.
 
-### >기타 속성 값들
+### 기타 속성 값들
+**`WIP`**, 적용해 나가면서 채워갈 예정.
+
 - https://developer.android.com/guide/topics/manifest/activity-element
-> `WIP`, 적용해 나가면서 채워갈 예정.
+
 
 #### `exported`
 - 다른 application 의 구성요소에서 `Activity` 를 시작할 수 있는지에 대한 설정값
@@ -31,12 +35,13 @@ default : false
 
 - 해당하는 `activity` 가 다른 `activity` 의 하위요소로 실행될 수 있음을 나타낸다.
 
-## Declare IntentFilter
+## 2. Declare IntentFilter
 - https://developer.android.com/guide/components/intents-filters?hl=en
 - [Intent 정리](https://github.com/IN-SOPT-ANDROID/daehwan.gye/wiki/Intent)
 
+---
 
-# [1] methods
+# methods
 
 #### `serContentView(resId:Int)`
 layout 파일을 객체화시키는 method
