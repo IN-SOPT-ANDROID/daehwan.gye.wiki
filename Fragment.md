@@ -24,4 +24,20 @@
 ### `addToBackStack()`
 
 
+# methods
+## `onCreateView()`
+`onCreate(Bundle)` 과 `onViewCreated(View, Bundle)` 사이에서 호출되어지는 메서드로, 해당 Fragment 의 초기화 블럭 역할을 담당한다.
+
+<img width="921" alt="스크린샷 2022-10-09 오후 8 59 26" src="https://user-images.githubusercontent.com/26921986/194755642-bc654d3c-fc0a-41ae-bc9b-30625681ede1.png">
+
+`performCreateView(LayoutInflater, ViewGroup, Bundle)` 에서 호출되어진다.
+<img width="1002" alt="스크린샷 2022-10-09 오후 9 02 13" src="https://user-images.githubusercontent.com/26921986/194755742-b1991a14-4e7a-4770-ba7d-2cc9b3b56ba0.png">
+
+현재는 Fragment 의 View 를 생성하는 단계이므로, Fragment 의 상태를 관리하는 `FragmentStateManager` 의 관리하에 들어간다.
+- `ensureInflatedView()`
+- `moveToExpectedState()`
+<img width="1057" alt="스크린샷 2022-10-09 오후 9 44 41" src="https://user-images.githubusercontent.com/26921986/194757536-195346cd-24bc-41a3-b56a-f8e28c0cadb1.png">
+
+
+
 ## Activity vs Fragment
