@@ -39,3 +39,12 @@ Intent 하위에 상수 String 으로써 static 하게 여럿 정의가 되어�
   - 많이 쌓이게 되면 메모리에 대한 정리가 필요하지 않을까? DVM 이 알아서 해주나?
   - 해준다면, 어떤 기준으로 처리가 되는지? (JVM 과 같이 세대를 나눠서 처리하는가?)
 
+
+# methods
+## 데이터를 전달하는 경우
+### `putExtra()`
+여러 타입들을 담을 수 있다. (String, Long, Boolean, ... , Parcelable )
+
+- (Parcelable)[]
+
+## `hasExtra()`
