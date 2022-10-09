@@ -21,10 +21,10 @@ Activity 를 선언하기위해 필요한 최소한의 속성은 `android:name` 
 
 #### `exported`
 - 다른 application 의 구성요소에서 `Activity` 를 시작할 수 있는지에 대한 설정값
-- [ ] true
-: 다른 앱에서 해당 `Activity`를 실행할 수 있다.
-- [ ] false
-: 다른 앱에서 해당 `Activity`를 실행할 수 없다. 즉 같은 앱 또는 사용자 ID 가 같은 앱에서만 시작이 가능하다.
+  - true
+  : 다른 앱에서 해당 `Activity`를 실행할 수 있다.
+  - false
+  : 다른 앱에서 해당 `Activity`를 실행할 수 없다. 즉 같은 앱 또는 사용자 ID 가 같은 앱에서만 시작이 가능하다.
 
 `Intent Filter` 를 사용하는 경우 false 로 설정하면 안된다.  
 -> `ActivityNotFoundException` 발생
