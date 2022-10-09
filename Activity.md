@@ -5,7 +5,7 @@ crutial component of an Android app, provides the window in which the app draws 
 - View 처리
 - Event 처리
 
-# Manifest
+# [1] Manifest
 Activity 를 활용하기 위해, manifest 에 Activity  를 선언하고, 설정값들을 추가해주어야한다.
 
 ## Declare Activity
@@ -36,7 +36,7 @@ default : false
 - [Intent 정리](https://github.com/IN-SOPT-ANDROID/daehwan.gye/wiki/Intent)
 
 
-# methods
+# [1] methods
 
 #### `serContentView(resId:Int)`
 layout 파일을 객체화시키는 method
