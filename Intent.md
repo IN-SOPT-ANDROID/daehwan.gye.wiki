@@ -14,6 +14,26 @@ Intent 는 다른 app component 로 부터의 요청에 대한 messaging object 
 ## Starting a service
 `WIP`
 
+# Intent Build
+
+### Component
+- `setComponent()`, `setClass()`, `setClassName()` 혹은 Intent 생성자를 통해서 명시적으로 대상 component 를 선언한다.
+- Service 를 시작할때는 반드시 Explicit Intent 를 활용해야한다. (component name 을 명시해야한다.)
+
+### Action
+Intent 를 가지고 하는 행위에 대한 정의이다.
+Intent 하위에 상수 String 으로써 static 하게 여럿 정의가 되어있다. ex. `ACTION_VIEW`
+
+
+## Types
+### Explicit
+어떤 application 이 Intent 를 만족하는지 package name, component class name 등을 명시적으로 표현한다.
+
+### Implicit
+별도의 명시를 하지 않는다.
+
+- 명시를 하지 않으므로, 암시적 인텐트를 활용할 경우 반드시 IntentFilter 를 거쳐야만 한다.
+
 # Questions
 - [ ] Intent instance 에 대한 GC 처리는 어떻게 되는지?
   - 많이 쌓이게 되면 메모리에 대한 정리가 필요하지 않을까? DVM 이 알아서 해주나?
