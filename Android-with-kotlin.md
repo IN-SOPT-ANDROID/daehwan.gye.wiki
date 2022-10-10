@@ -15,3 +15,6 @@ val e = try {
 ## RunCatching
 - https://medium.com/harrythegreat/kotlin-runcatching%EA%B3%BC-result-%ED%83%80%EC%9E%85-ab261f47efa8
 <img width="739" alt="스크린샷 2022-10-09 오후 4 52 41" src="https://user-images.githubusercontent.com/26921986/194744702-1f1f748a-7415-400b-be5c-28967d758cdb.png">
+
+# Generic
+> 기존의 Java 에서 `a extends T` 혹은 `a super T` 와 같은 형태를 kotlin 에서는 `out`과 `in` 으로 활용한다.
